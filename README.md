@@ -59,8 +59,6 @@ python tilt_analysis.py --dat data/Run1295.dat --no-show
 
 ### Calibration data
 
-Hardcoded in the script (translated from the notebook):
-
 | Applied Voltage (V) | Tilt (μrad) |
 |---|---|
 | 0 | −2.0 |
@@ -81,24 +79,6 @@ Expected format: whitespace-delimited, no header row.
 - Column 0 → x-axis (sample index or time)
 - Column 1 → tilt channel 1 (μrad)
 - Column 2 → tilt channel 2 (optional)
-
-If the file is not found the script falls back to empty placeholder axes,
-matching the original notebook's behaviour when `Run1295.dat` was absent.
-
----
-
-## Notes
-
-- Plot style mirrors the Mathematica originals: Times New Roman 12 pt, golden-ratio
-  aspect ratio, black frame, orange scatter markers, blue fit line.
-- The calibration notebook contained two slightly different measurement passes.
-  The fit uses the second pass (`data_y`); the first pass (`tilt`) is retained
-  as a reference variable.
-- `tilt_plots_10_11_2022.nb` was incomplete at the time of translation — the
-  `.dat` import returned `{}` and both plot cells were empty. Column labels in
-  the run-data plots should be updated once the data format is confirmed.
-
----
 
 ## Repository structure
 
